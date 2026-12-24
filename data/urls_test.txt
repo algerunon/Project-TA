@@ -1,4 +1,0 @@
-# URL uji scraping (situs umum, label 0)
-https://example.com
-example.org
-https://example.net
