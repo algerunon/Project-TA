@@ -1,0 +1,226 @@
+[
+  {
+    "name": "url_len",
+    "type": "int",
+    "group": "url",
+    "desc": "Panjang URL",
+    "ext_ok": true
+  },
+  {
+    "name": "host_len",
+    "type": "int",
+    "group": "url",
+    "desc": "Panjang hostname",
+    "ext_ok": true
+  },
+  {
+    "name": "path_len",
+    "type": "int",
+    "group": "url",
+    "desc": "Panjang path",
+    "ext_ok": true
+  },
+  {
+    "name": "n_digits",
+    "type": "int",
+    "group": "url",
+    "desc": "Jumlah digit di host",
+    "ext_ok": true
+  },
+  {
+    "name": "n_hyphens",
+    "type": "int",
+    "group": "url",
+    "desc": "Jumlah tanda hubung di host",
+    "ext_ok": true
+  },
+  {
+    "name": "n_dots",
+    "type": "int",
+    "group": "url",
+    "desc": "Jumlah titik di host",
+    "ext_ok": true
+  },
+  {
+    "name": "n_subdomains",
+    "type": "int",
+    "group": "url",
+    "desc": "Jumlah subdomain di luar domain utama",
+    "ext_ok": true
+  },
+  {
+    "name": "has_query",
+    "type": "bool",
+    "group": "url",
+    "desc": "Ada query string",
+    "ext_ok": true
+  },
+  {
+    "name": "is_https",
+    "type": "bool",
+    "group": "url",
+    "desc": "Skema https",
+    "ext_ok": true
+  },
+  {
+    "name": "tld",
+    "type": "str",
+    "group": "url",
+    "desc": "TLD, termasuk akhiran dua tingkat (.co.id dst.)",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_in_host",
+    "type": "int",
+    "group": "url",
+    "desc": "Jumlah kata leksikon yang muncul di host",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_in_path",
+    "type": "int",
+    "group": "url",
+    "desc": "Jumlah kata leksikon yang muncul di path",
+    "ext_ok": true
+  },
+  {
+    "name": "text_len",
+    "type": "int",
+    "group": "keyword",
+    "desc": "Panjang teks tampak (karakter)",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_count_body",
+    "type": "int",
+    "group": "keyword",
+    "desc": "Total kemunculan kata leksikon di teks",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_unique_body",
+    "type": "int",
+    "group": "keyword",
+    "desc": "Jumlah kata leksikon berbeda yang muncul",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_density_body",
+    "type": "float",
+    "group": "keyword",
+    "desc": "kw_count_body / jumlah kata (0 bila teks kosong)",
+    "ext_ok": true
+  },
+  {
+    "name": "title_len",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Panjang title",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_in_title",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Kata leksikon di title",
+    "ext_ok": true
+  },
+  {
+    "name": "desc_len",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Panjang meta description",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_in_desc",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Kata leksikon di meta description",
+    "ext_ok": true
+  },
+  {
+    "name": "meta_keywords_n",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah item di meta keywords (dipisah koma)",
+    "ext_ok": true
+  },
+  {
+    "name": "kw_in_meta_keywords",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Kata leksikon di meta keywords",
+    "ext_ok": true
+  },
+  {
+    "name": "n_links",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah elemen <a href>",
+    "ext_ok": true
+  },
+  {
+    "name": "n_links_external",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah link dengan host berbeda dari halaman",
+    "ext_ok": true
+  },
+  {
+    "name": "ratio_links_external",
+    "type": "float",
+    "group": "metadata",
+    "desc": "n_links_external / n_links (0 bila tanpa link)",
+    "ext_ok": true
+  },
+  {
+    "name": "n_iframe",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah <iframe>",
+    "ext_ok": true
+  },
+  {
+    "name": "n_script",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah <script>",
+    "ext_ok": true
+  },
+  {
+    "name": "n_img",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah <img>",
+    "ext_ok": true
+  },
+  {
+    "name": "n_forms",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Jumlah <form>",
+    "ext_ok": true
+  },
+  {
+    "name": "has_password_input",
+    "type": "bool",
+    "group": "metadata",
+    "desc": "Ada <input type=password>",
+    "ext_ok": true
+  },
+  {
+    "name": "has_og_title",
+    "type": "bool",
+    "group": "metadata",
+    "desc": "Ada tag og:title",
+    "ext_ok": true
+  },
+  {
+    "name": "html_len",
+    "type": "int",
+    "group": "metadata",
+    "desc": "Panjang HTML mentah",
+    "ext_ok": true
+  }
+]
